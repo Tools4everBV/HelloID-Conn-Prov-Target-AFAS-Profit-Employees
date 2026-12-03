@@ -124,10 +124,7 @@ The following settings are required to connect to the API.
 
 The data collection retrieved by the GetConnector is sufficient for HelloID to provision persons. The data collection can be changed by the customer itself to meet their requirements.
 
-| Connector                                               | Field               | Default filter            |
-| ------------------------------------------------------- | ------------------- | ------------------------- |
-| __Tools4ever - HelloID - T4E_HelloID_Target_Employees__ | contract start date | <[Vandaag + 3 maanden]    |
-|                                                         | contract end date   | >[Vandaag - 3 maanden];[] |
+The GetConnector `Tools4ever - HelloID - T4E_HelloID_Target_Employees` has no default filter. The actions and the import script (reconciliation, entitlement import and rule mining) need all employees, so a filter on contract dates (as used in the source connector) does not fit here. A customer can add a filter when needed, as long as every account that HelloID manages stays in scope.
 
 ### Correlation configuration
 
